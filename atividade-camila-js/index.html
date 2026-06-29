@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lista de Estudos</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="container">
+    <header class="cabecalho">
+      <h1>Lista de Estudos</h1>
+      <p id="resumo" class="resumo">Nenhuma tarefa cadastrada.</p>
+    </header>
+
+    <form id="formulario" class="formulario">
+      <input
+        id="tarefa"
+        name="tarefa"
+        type="text"
+        placeholder="Ex.: revisar DOM"
+        autocomplete="off"
+      >
+      <button type="submit">Adicionar</button>
+    </form>
+
+    <p id="mensagem" class="mensagem"></p>
+
+    <section class="acoes" aria-label="Acoes da lista">
+      <button id="limpar-concluidas" class="botao-secundario" type="button">
+        Limpar concluidas
+      </button>
+    </section>
+
+    <ul id="lista" class="lista"></ul>
+  </main>
+
+  <script src="javascript/script.js"></script>
+</body>
+</html>
